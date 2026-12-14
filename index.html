@@ -1,59 +1,36 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rochester&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="./style.css">
-    <title>Calculator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f1eb">
+  <title>Everyday Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>Calculator</h1>
-    <div id="container">
-        <div id="content">
-            <div id="resultLabel">
-                <input type="button" id="calculation">
-            </div>
-            <div id="buttonContainer">
-                <div class="subContainer 1">
-                    <button id="Ac">AC</button>
-                    <button id="del">DEL</button>
-                    <button id="percent" value="%">%</button>
-                </div>
-               <div class="subContainer 2">
-                    <button id="num" value="9">9</button>
-                    <button id="num" value="8">8</button>
-                    <button id="num" value="7">7</button>
-                    <button id="divide" value="/">/</button>
-               </div>
-               <div class="subContainer 3">
-                    <button id="num" value="6">6</button>
-                    <button id="num" value="5">5</button>
-                    <button id="num" value="4">4</button>
-                    <button id="multiply" value="*">x</button>
-                </div>
-                <div class="subContainer 4">
-                    <button id="num" value="3">3 </button>
-                    <button id="num" value="2">2</button>
-                    <button id="num" value="1">1</button>
-                    <button id="minus" value="-">-</button>
-               </div>
-               <div class="subContainer 5">
-                    <button id="num" value="0">0</button>
-                    <button id="dot" value=".">.</button>
-                    <button id="assignment" value="=">=</button>
-                    <button id="add" value="+">+</button>
-                </div>
-            </div>
+  <div class="page">
+    <header class="topbar"><a class="brand" href="./">Calculator</a></header>
+    <main class="main">
+<section class="calculator-wrap" aria-label="Calculator">
+        <div class="calculator">
+          <div class="calculator-top"><span>THE EVERYDAY CALCULATOR</span><span class="status"><i></i> READY TO GO</span></div>
+          <div class="display" aria-live="polite" aria-atomic="true"><div id="expression" class="expression">&nbsp;</div><output id="display">0</output></div>
+          <div class="keys">
+            <button class="key utility" data-action="clear">AC</button><button class="key utility" data-action="delete" aria-label="Delete last digit">⌫</button><button class="key utility" data-action="percent" aria-label="Percent">%</button><button class="key operator" data-operator="/" aria-label="Divide">÷</button>
+            <button class="key" data-number="7">7</button><button class="key" data-number="8">8</button><button class="key" data-number="9">9</button><button class="key operator" data-operator="*" aria-label="Multiply">×</button>
+            <button class="key" data-number="4">4</button><button class="key" data-number="5">5</button><button class="key" data-number="6">6</button><button class="key operator" data-operator="-" aria-label="Subtract">−</button>
+            <button class="key" data-number="1">1</button><button class="key" data-number="2">2</button><button class="key" data-number="3">3</button><button class="key operator" data-operator="+" aria-label="Add">+</button>
+            <button class="key zero" data-number="0">0</button><button class="key" data-number=".">.</button><button class="key equals" data-action="equals" aria-label="Equals">=</button>
+          </div>
         </div>
-        
-    </div>
-    <footer> Prepared by: Amanuel Naizghi@2024 copyright reserved</footer>
-       
-
-        <script src="./script.js"></script>
+      </section>
+    </main>
+    <footer><span>BUILT BY <strong>AMANUEL</strong></span><span>INSPIRED BY <a href="https://www.theodinproject.com/">THE ODIN PROJECT</a> <span aria-hidden="true">↗</span></span></footer>
+  </div>
 </body>
 </html>
+
